@@ -1,0 +1,15 @@
+{
+  "name": "office-supply-management",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build && node --experimental-strip-types server/index.ts",
+    "check:server": "tsc -p tsconfig.server.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.0"
+  }
+}

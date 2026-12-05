@@ -1,0 +1,6 @@
+body { background: #f4f6f9; color: #243249; }
+header { background: #173451; color: white; }
+.card { border: 1px solid #e0e5eb; border-radius: .65rem; }
+.table td, .table th { vertical-align: middle; }
+.table th { white-space: nowrap; }
+.vehicle-image { width: 90px; height: 55px; object-fit: cover; border-radius: .35rem; }
